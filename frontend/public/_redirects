@@ -1,1 +1,1 @@
-/api/*  https://<your-backend>.onrender.com/api/:splat  200
+/api/*  https://my-movie-app-kckn.onrender.com/api/:splat  200
