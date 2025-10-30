@@ -10,6 +10,13 @@ import { getTmdbAuthInfo } from "./tmdb.js";
 
 dotenv.config();
 
+import cors from "cors";
+const allowed = [
+  "http://localhost:8888",           // локально netlify dev (опц.)
+  "https://<your-site>.netlify.app"  // <-- заміни на свій домен Netlify
+];
+app.use(cors({ origin: allowed, credentials: false }));
+
 const app = express();
 app.use(cors());
 app.use(express.json());
