@@ -1,0 +1,5 @@
+node_modules/
+npm-debug.log
+backend/firebase-service-account.json
+backend/.env
+.DS_Store

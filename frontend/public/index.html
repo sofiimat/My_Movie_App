@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>My Movie App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="/css/styles.css" rel="stylesheet" />
+    <!-- 🎬 Favicon as inline SVG (works in modern browsers) -->
+    <link
+      rel="icon"
+      href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="0.9em" font-size="90">🎬</text></svg>'
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1><button id="homeBtn" class="linklike">My Movie App</button></h1>
+      <div class="auth-controls">
+        <span id="userEmail" class="user-email"></span>
+        <button id="signInBtn" class="btn">Sign in with Google</button>
+        <button id="signOutBtn" class="btn btn-secondary" style="display: none">
+          Sign out
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="search" id="searchSection">
+        <div class="searchBox">
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="Search by title or actor..."
+            autocomplete="off"
+          />
+          <button id="clearBtn" class="clear-btn" aria-label="Clear">×</button>
+        </div>
+        <!-- dropdown now in normal flow so it doesn't cover cards -->
+        <div id="searchDropdown" class="dropdown"></div>
+      </section>
+
+      <!-- details panel under search (hidden until a movie is selected) -->
+      <section id="details" class="details" style="display: none"></section>
+
+      <section class="results">
+        <h2>Results</h2>
+        <div id="resultsGrid" class="grid"></div>
+      </section>
+
+      <section class="favorites">
+        <h2>Your Favorites</h2>
+        <div id="favoritesGrid" class="grid"></div>
+      </section>
+    </main>
+
+    <script src="/js/firebaseConfig.js"></script>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>
